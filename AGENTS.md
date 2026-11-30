@@ -11,3 +11,4 @@
 
 - Use the shared PageHero for inner-page opening images, including mobile; this keeps picture placement consistent across pages.
 - Import supplied product photographs through Lovable Assets JSON pointers and preserve their original aspect ratio; this avoids cropping packaging and duplicating binary assets.
+- External deployments use Nitro's cloudflare-pages preset with generated deployment configuration and Node compatibility; Pages requires a different output layout from Cloudflare Workers, while Lovable retains its own build target.
