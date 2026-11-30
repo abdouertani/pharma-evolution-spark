@@ -7,8 +7,8 @@ interface PageHeroProps {
   label: string;
   title: ReactNode;
   description: string;
-  ctaLabel: string;
-  ctaTo: string;
+  ctaLabel?: string;
+  ctaTo?: string;
   image?: string;
   imageAlt?: string;
   imageFit?: "cover" | "contain";
@@ -39,13 +39,11 @@ export function PageHero({
             <p className="mt-4 max-w-md text-sm leading-relaxed text-primary-foreground/85 sm:text-base">
               {description}
             </p>
-            <Button asChild className="mt-8 h-auto rounded-full bg-background px-6 py-3 font-heading text-sm font-semibold text-navy shadow-sm hover:bg-background/90">
-            <Link
-              to={ctaTo}
-            >
-              {ctaLabel} <ArrowRight className="h-4 w-4" />
-            </Link>
-            </Button>
+            {ctaLabel && ctaTo && (
+              <Button asChild className="mt-8 h-auto rounded-full bg-background px-6 py-3 font-heading text-sm font-semibold text-navy shadow-sm hover:bg-background/90">
+                <Link to={ctaTo}>{ctaLabel} <ArrowRight className="h-4 w-4" /></Link>
+              </Button>
+            )}
           </div>
           {image && (
             <div className={`relative min-h-56 overflow-hidden md:min-h-80 ${imageFit === "contain" ? "bg-pastel-pink" : ""}`}>

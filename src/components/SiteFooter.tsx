@@ -53,7 +53,7 @@ export function SiteFooter() {
             </li>
             <li className="flex items-center gap-2">
               <Mail className="h-4 w-4 shrink-0 text-primary" />
-              firas.b.khalifa@pharmaevolution.net
+              info@pharmaevolution.net
             </li>
           </ul>
         </div>

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/partners")({
       {
         name: "description",
         content:
-          "PharmaEvolution partners with Adoderm GmbH (Germany) and regulatory authorities across Africa — ANMAPS, ARP, AIRP, DPM, and AMMPS.",
+          "PharmaEvolution partners with Adoderm GmbH (Germany) and regulatory authorities across Africa — ANMPS, ARP, AIRP, DPM, and AMMPS.",
       },
       { property: "og:title", content: "Partners — PharmaEvolution" },
       {
@@ -42,7 +42,7 @@ const variofillStats = [
 ];
 
 const regulators = [
-  { abbr: "ANMAPS", region: "Tunisia & Gabon" },
+  { abbr: "ANMPS", region: "Tunisia" },
   { abbr: "ARP", region: "Senegal" },
   { abbr: "AIRP", region: "Côte d'Ivoire" },
   { abbr: "DPM", region: "Mali" },
