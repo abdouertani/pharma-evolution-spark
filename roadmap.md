@@ -6,7 +6,7 @@
 - [x] Verify images and page layouts on desktop and mobile.
 - [x] Confirm package compatibility after the final adjustment.
 
-# Cloudflare Pages hosting
-- [x] Configure the external build for Cloudflare Pages.
+# Hostinger hosting
+- [x] Configure the external build for Hostinger Web App (Node.js).
 - [x] Document GitHub deployment and custom-domain setup without interrupting Zoho Mail.
-- [ ] Deploy in the client's Cloudflare account and connect the domain — requires account access and DNS changes by the account owner.
+- [ ] Deploy on Hostinger and connect the domain — requires account access and DNS changes by the account owner.

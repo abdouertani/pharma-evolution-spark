@@ -7,11 +7,10 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
-  // Cloudflare Pages needs the Pages worker layout, not the default Workers layout.
+  // Hostinger Web Apps run a Node.js server from .output/server/index.mjs.
   // Lovable keeps its own publishing target inside the preview/build environment.
   nitro: {
-    preset: "cloudflare-pages",
-    cloudflare: { nodeCompat: true, deployConfig: true },
+    preset: "node-server",
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
