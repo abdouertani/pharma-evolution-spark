@@ -4,6 +4,7 @@
 - [x] Replace product photos throughout the site with supplied originals.
 - [x] Fill page openings with pictures, following the three Figma references.
 - [x] Verify images and page layouts on desktop and mobile.
+- [x] Make externally hosted pictures self-contained and use the injection map as Home slide 2.
 - [x] Confirm package compatibility after the final adjustment.
 
 # Hostinger hosting

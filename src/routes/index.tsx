@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import heroHome from "../assets/hero-home.jpg";
-import heroProducts from "../assets/hero-products.jpg";
+import injectionMapAsset from "../assets/home-injection-map.png.asset.json";
 import variofillAsset from "../assets/product-variofill.png.asset.json";
 import { Button } from "../components/ui/button";
 
@@ -70,9 +70,13 @@ const steps = [
 function HomePage() {
   const [slide, setSlide] = useState(0);
   const slides = [
-    { image: heroHome, alt: "Body contouring aesthetic treatment" },
-    { image: heroProducts, alt: "LED skincare treatment" },
-    { image: variofillAsset.url, alt: "Variofill gluteal augmentation product" },
+    { image: heroHome, alt: "Body contouring aesthetic treatment", className: "object-cover" },
+    {
+      image: injectionMapAsset.url,
+      alt: "Injection map showing facial treatment areas including the forehead, eyebrows, lips, and tear troughs",
+      className: "bg-background object-contain",
+    },
+    { image: variofillAsset.url, alt: "Variofill gluteal augmentation product", className: "object-cover" },
   ];
 
   return (
@@ -117,7 +121,8 @@ function HomePage() {
               alt={slides[slide]?.alt}
               width={1024}
               height={1024}
-              className="aspect-square w-full object-cover"
+              fetchPriority={slide === 0 ? "high" : "low"}
+              className={`aspect-square w-full ${slides[slide]?.className ?? "object-cover"}`}
             />
           </div>
           {/* Product overlay chip */}
